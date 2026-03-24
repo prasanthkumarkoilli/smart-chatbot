@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Context-Aware Support Chatbot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="shell">
+        <section class="hero">
+            <p class="eyebrow">Problem Statement 5</p>
+            <h1>Context-Aware Conversational Chatbot</h1>
+            <p class="subtext">A customer-support assistant that remembers multi-turn context, detects intent, and guides users through coherent support flows.</p>
+        </section>
+
+        <section class="chat-container">
+            <div class="chat-header">
+                <div>
+                    <h2>Support Assistant</h2>
+                    <p>Session memory enabled</p>
+                </div>
+            </div>
+
+            <div id="chat-box"></div>
+
+            <div class="quick-actions">
+                <button onclick="document.getElementById('msg').value='Track order ORD12345'; sendMessage();">Track Order</button>
+                <button onclick="document.getElementById('msg').value='I want a refund'; sendMessage();">Refund</button>
+                <button onclick="document.getElementById('msg').value='Change my delivery address'; sendMessage();">Update Address</button>
+            </div>
+
+            <div class="input-area">
+                <input type="text" id="msg" placeholder="Type a customer-support request..." />
+                <button onclick="sendMessage()">Send</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
